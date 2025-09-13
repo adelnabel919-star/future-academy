@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أكاديمية المستقبل</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Cairo", sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    }
+
+    header img {
+      height: 55px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #004080, #0073e6);
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 30px;
+      margin-bottom: 25px;
+      color: #004080;
+      position: relative;
+      display: inline-block;
+    }
+
+    section h2::after {
+      content: "";
+      width: 60%;
+      height: 3px;
+      background: #0073e6;
+      display: block;
+      margin: 8px auto 0;
+      border-radius: 3px;
+    }
+
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 15px;
+      width: 250px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+
+    /* أزرار التواصل */
+    .social-links {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .social-links a {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .facebook {
+      background: #1877f2;
+    }
+
+    .facebook:hover {
+      background: #0d5adf;
+    }
+
+    .whatsapp {
+      background: #25d366;
+    }
+
+    .whatsapp:hover {
+      background: #1da851;
+    }
+
+    footer {
+      background: #004080;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="شعار الأكاديمية">
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#about">عن الأكاديمية</a>
+      <a href="#courses">المواد</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>مرحباً بكم في أكاديمية المستقبل</h1>
+    <p>مؤسسة تعليمية رائدة تقدم جميع المواد الدراسية والمناهج المصرية والخليجية.</p>
+  </section>
+
+  <section id="about">
+    <h2>عن الأكاديمية</h2>
+    <p>أكاديمية المستقبل تهدف إلى تطوير الطلاب من خلال تقديم تعليم عصري يواكب احتياجات العصر.</p>
+  </section>
+
+  <section id="courses">
+    <h2>المواد الدراسية</h2>
+    <div class="cards">
+      <div class="card">📘 اللغة العربية</div>
+      <div class="card">📗 الرياضيات</div>
+      <div class="card">📙 العلوم</div>
+      <div class="card">📕 اللغة الإنجليزية</div>
+      <div class="card">🌍 اللغة الفرنسية</div>
+      <div class="card">💻 التكنولوجيا</div>
+      <div class="card">🎨الفنون والتصميم</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>📞 01055636875</p>
+  
+
+    <div class="social-links">
+      <a href="https://www.facebook.com/share/1CAExRPArV/" class="facebook" target="_blank">فيسبوك</a>
+      <a href="https://chat.whatsapp.com/Cx65vhCxGaV04wTTSuhRBE?mode=ems_copy_t" class="whatsapp" target="_blank">واتساب</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 أكاديمية المستقبل - جميع الحقوق محفوظة</p>
+  </footer>
+
+</body>
+</html>
